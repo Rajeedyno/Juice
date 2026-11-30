@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Streamlit
+.streamlit/
+
+# Model checkpoints
+# Keep the trained model locally; GitHub rejects files over 100 MB.
+models/*.pth
+
+# macOS
+.DS_Store
+config.bat
+node_modules

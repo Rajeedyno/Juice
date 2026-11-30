@@ -1,0 +1,9 @@
+streamlit
+torch
+torchvision
+timm
+pillow
+pillow-heif
+fastapi
+uvicorn
+python-multipart
